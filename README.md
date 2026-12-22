@@ -17,7 +17,7 @@ We forecast the speed at highway sensors **15, 30 and 60 minutes ahead** and fla
 
 ## Dataset
 
-[PEMS-BAY](https://zenodo.org/records/5724362?preview_file=PEMS-BAY.csv): speeds (mph) from 325 loop-detector sensors in the San Francisco Bay Area, recorded every 5 minutes from 1 January to 30 June 2017 [1]. Missing readings are encoded as zeros. We model **20 sensors** chosen at random from those with under 5% missing data in the training period.
+[PEMS-BAY](https://zenodo.org/records/5724362?preview_file=PEMS-BAY.csv): speeds (mph) from 325 loop-detector sensors in the San Francisco Bay Area, recorded every 5 minutes from 1 January to 30 June 2017. Missing readings are encoded as zeros. We model **20 sensors** chosen at random from those with under 5% missing data in the training period.
 
 The notebook loads `PEMS-BAY.csv` from the URL in its first data-loading cell. To run offline, download the given PEMS-BAY.csv file and replace that URL with a local path.
 
